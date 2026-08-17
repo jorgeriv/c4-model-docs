@@ -1,0 +1,11 @@
+extension:
+  id: "c4-architecture"
+  name: "C4 Architecture"
+  version: "0.1.0"
+  description: "Explicit C4 proposal workflow for Spec Kit plans."
+  category: "docs"
+  effect: "read-write"
+requires:
+  speckit_version: ">=0.1.0"
+commands:
+  - "commands/speckit.c4.propose.md"

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "c4docs"
+version = "0.1.0"
+description = "Evidence-backed C4 documentation workflows for Structurizr"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+c4docs = "c4docs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

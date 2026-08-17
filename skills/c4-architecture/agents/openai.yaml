@@ -1,0 +1,4 @@
+interface:
+  display_name: "C4 Architecture"
+  short_description: "Evidence-backed C4 documentation"
+  default_prompt: "Use $c4-architecture to document this repository and render an evidence-backed C4 model."

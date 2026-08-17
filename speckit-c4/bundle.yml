@@ -1,0 +1,12 @@
+bundle:
+  id: "c4-architecture"
+  name: "C4 Architecture"
+  version: "0.1.0"
+  role: "architecture-documentation"
+components:
+  extensions:
+    - id: "c4-architecture"
+      path: "."
+  presets:
+    - id: "c4-architecture-plan"
+      path: "preset"
